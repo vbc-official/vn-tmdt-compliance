@@ -2,7 +2,7 @@
 
 | Loại hình website / ứng dụng | Dấu hiệu nhận diện | Thủ tục bắt buộc | Cơ quan tiếp nhận | Biểu mẫu (Phụ lục II) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Giới thiệu đơn thuần** | Chỉ giới thiệu doanh nghiệp, tin tức, form liên hệ/báo giá. Không có giỏ hàng/đặt mua online. | Miễn trừ | — | Không yêu cầu |
+| **Giới thiệu đơn thuần** | Chỉ giới thiệu doanh nghiệp, tin tức, form liên hệ/báo giá. Không có giỏ hàng/đặt mua online. | Miễn trừ | - | Không yêu cầu |
 | **Kinh doanh trực tiếp có đặt hàng trực tuyến** *(Tích xanh)* | Chủ quản tự bán hàng hóa/dịch vụ của chính mình; có trang đặt mua, giỏ hàng hoặc thanh toán online. | **Thông báo** | Sở Công Thương / UBND cấp tỉnh | **Mẫu số 01** (Tờ khai thông báo) |
 | **Nền tảng TMĐT trung gian / MXH TMĐT / Tích hợp** *(Tích đỏ)* | Cho bên thứ ba mở gian hàng/tài khoản đăng bán, sàn giao dịch, tiếp thị liên kết đa bên, giữ tiền hộ. | **Đăng ký** *(bắt buộc là pháp nhân)* | Cục TMĐT & KTS (Bộ Công Thương) | **Mẫu số 02** (Tờ khai) + **Mẫu số 05** (Đề án hoạt động) |
 

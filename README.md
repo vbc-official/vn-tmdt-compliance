@@ -5,25 +5,25 @@ Bộ công cụ và AI Skill (`SKILL.md`) dành cho Antigravity, Claude Code, Ge
 ## Tính năng chính
 - **Phân loại thủ tục chính xác:** Miễn trừ / **Thông báo nền tảng kinh doanh trực tiếp (Tích xanh - Mẫu số 01, Sở Công Thương)** / **Đăng ký nền tảng trung gian (Tích đỏ - Mẫu số 02 & Đề án Mẫu số 05, Cục TMĐT&KTS)**.
 - **Trọn bộ 09 văn bản quy định + Tờ khai Mẫu 01 + Quyết định ban hành:**
-  1. Chính sách bảo mật dữ liệu cá nhân *(gồm quy trình 04 bước hạn chế xử lý, xóa, hủy dữ liệu — Điều 5 NĐ 248)*
-  2. Phương thức tiếp nhận và giải quyết phản ánh, yêu cầu, khiếu nại *(gồm bảng SLA phản hồi ban đầu & giải quyết theo từng loại sự cố — Điều 7 NĐ 248)*
-  3. Chính sách giá *(hiển thị rõ đã/chưa gồm VAT 10% và tách bạch tại bước đặt mua — Điều 8 NĐ 248)*
+  1. Chính sách bảo mật dữ liệu cá nhân *(gồm quy trình 04 bước hạn chế xử lý, xóa, hủy dữ liệu - Điều 5 NĐ 248)*
+  2. Phương thức tiếp nhận và giải quyết phản ánh, yêu cầu, khiếu nại *(gồm bảng SLA phản hồi ban đầu & giải quyết theo từng loại sự cố - Điều 7 NĐ 248)*
+  3. Chính sách giá *(hiển thị rõ đã/chưa gồm VAT 10% và tách bạch tại bước đặt mua - Điều 8 NĐ 248)*
   4. Chính sách thanh toán *(Điều 10 NĐ 248)*
-  5. Điều kiện, hạn chế cung cấp hàng hóa/dịch vụ *(gồm thông số kỹ thuật, chu kỳ sử dụng, gia hạn, giới hạn kỹ thuật — Điều 9 & 15 NĐ 248)*
+  5. Điều kiện, hạn chế cung cấp hàng hóa/dịch vụ *(gồm thông số kỹ thuật, chu kỳ sử dụng, gia hạn, giới hạn kỹ thuật - Điều 9 & 15 NĐ 248)*
   6. Giao hàng, đổi trả / Phương thức cung cấp, chấm dứt dịch vụ & bồi hoàn SLA *(Điều 13, 14, 16 NĐ 248)*
   7. Hình thức hỗ trợ trực tuyến
   8. Điều khoản sử dụng & điều kiện giao dịch chung *(Điều 12 Luật TMĐT 2025)*
-  9. **Quyền và nghĩa vụ của các bên** *(văn bản công khai riêng tại chân trang — Điều 6 NĐ 248 & Khoản 1 Điều 11 Luật TMĐT 2025)*
+  9. **Quyền và nghĩa vụ của các bên** *(văn bản công khai riêng tại chân trang - Điều 6 NĐ 248 & Khoản 1 Điều 11 Luật TMĐT 2025)*
 - **Chuẩn hóa giao diện website:** Component React chân trang Điều 4 và `<OrderConsentCheckbox />` mặc định chưa tích, khóa nút đặt hàng cho đến khi người mua xác nhận đồng ý (Điều 12 Luật TMĐT 2025).
-- **Xuất PDF chuẩn Nghị định 30/2020/NĐ-CP:** Tự động căn lề A4 (`20/20/30/15mm`), phông Times New Roman, quốc hiệu – tiêu ngữ, đánh số trang từ trang 2 bằng `pdf-lib` và gộp nhiều văn bản vào 1 file cho các mục 1-file trên `online.gov.vn`.
+- **Xuất PDF chuẩn Nghị định 30/2020/NĐ-CP:** Tự động căn lề A4 (`20/20/30/15mm`), phông Times New Roman, quốc hiệu - tiêu ngữ, đánh số trang từ trang 2 bằng `pdf-lib` và gộp nhiều văn bản vào 1 file cho các mục 1-file trên `online.gov.vn`.
 - **Hướng dẫn Sàn trung gian (Tích đỏ):** Đề án Mẫu 05, tài khoản kiểm tra chỉ xem (`audit`), ảnh CSDL mã hóa, cơ chế giữ tiền/đối soát/rút tiền (Điều 26), ATTT cấp độ 3 (NĐ 331/2026) và lộ trình định danh điện tử VNeID v4.0 từ `01/01/2027` (Điều 52).
 
 ## Cài đặt
 
-**Tải nhanh:** [Bản phát hành mới nhất (v1.0.0)](https://github.com/cddoanhnghiepvietnam-commits/vn-tmdt-compliance/releases/latest), hoặc clone:
+**Tải nhanh:** [Bản phát hành mới nhất (v1.0.0)](https://github.com/vbc-official/vn-tmdt-compliance/releases/latest), hoặc clone:
 
 ```bash
-git clone https://github.com/cddoanhnghiepvietnam-commits/vn-tmdt-compliance.git
+git clone https://github.com/vbc-official/vn-tmdt-compliance.git
 ```
 
 ### Antigravity (dạng Plugin)
@@ -49,4 +49,4 @@ node skills/vn-tmdt-compliance/tools/audit-live-site.cjs --base https://tenmien.
 Bộ công cụ này hỗ trợ chuẩn hóa kỹ thuật và soạn thảo văn bản mẫu, không thay thế tư vấn pháp lý chuyên sâu. Doanh nghiệp tự chịu trách nhiệm rà soát nội dung trước khi ký số, đóng dấu và nộp lên `online.gov.vn`. Không đưa thông tin ĐKKD, CCCD thật hoặc thư mục `ho-so-tmdt/` lên kho mã công khai.
 
 ## Giấy phép
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Cộng đồng Doanh nghiệp Việt Nam.
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Cộng đồng Doanh nghiệp Việt Nam.

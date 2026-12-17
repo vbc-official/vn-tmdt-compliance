@@ -48,7 +48,7 @@ export function TmdtLegalFooter({ profile }: { profile: TmdtLegalProfile }) {
         <div className="space-y-2 md:col-span-7">
           <h2 className="text-base font-bold uppercase text-white">{profile.legalName}</h2>
           <p className="text-sm">
-            <b>MSDN/MST:</b> {profile.businessLicenseNo || profile.taxCode} — Cấp lần đầu ngày {profile.licenseIssueDate} tại {profile.licenseIssuePlace}
+            <b>MSDN/MST:</b> {profile.businessLicenseNo || profile.taxCode} - Cấp lần đầu ngày {profile.licenseIssueDate} tại {profile.licenseIssuePlace}
           </p>
           <p className="text-sm"><b>Địa chỉ trụ sở:</b> {profile.address}</p>
           <p className="text-sm">
