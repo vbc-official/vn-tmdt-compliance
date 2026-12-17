@@ -3,7 +3,7 @@
 Bộ công cụ và AI Skill (`SKILL.md`) dành cho Antigravity, Claude Code, Gemini CLI, Codex, Cursor… giúp **kiểm tra, hoàn thiện website thương mại điện tử và xuất trọn bộ hồ sơ pháp lý** theo **Luật Thương mại điện tử 2025**, **Nghị định 248/2026/NĐ-CP** và thể thức văn bản **Nghị định 30/2020/NĐ-CP**.
 
 ## Tính năng chính
-- **Phân loại thủ tục chính xác:** Miễn trừ / **Thông báo nền tảng kinh doanh trực tiếp (Tích xanh — Mẫu số 01, Sở Công Thương)** / **Đăng ký nền tảng trung gian (Tích đỏ — Mẫu số 02 & Đề án Mẫu số 05, Cục TMĐT&KTS)**.
+- **Phân loại thủ tục chính xác:** Miễn trừ / **Thông báo nền tảng kinh doanh trực tiếp (Tích xanh - Mẫu số 01, Sở Công Thương)** / **Đăng ký nền tảng trung gian (Tích đỏ - Mẫu số 02 & Đề án Mẫu số 05, Cục TMĐT&KTS)**.
 - **Trọn bộ 09 văn bản quy định + Tờ khai Mẫu 01 + Quyết định ban hành:**
   1. Chính sách bảo mật dữ liệu cá nhân *(gồm quy trình 04 bước hạn chế xử lý, xóa, hủy dữ liệu — Điều 5 NĐ 248)*
   2. Phương thức tiếp nhận và giải quyết phản ánh, yêu cầu, khiếu nại *(gồm bảng SLA phản hồi ban đầu & giải quyết theo từng loại sự cố — Điều 7 NĐ 248)*
