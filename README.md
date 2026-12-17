@@ -1,4 +1,4 @@
-# VN TMĐT Compliance — Chuẩn hóa Pháp lý Website TMĐT Việt Nam
+# VN TMĐT Compliance - Chuẩn hóa Pháp lý Website TMĐT Việt Nam
 
 Bộ công cụ và AI Skill (`SKILL.md`) dành cho Antigravity, Claude Code, Gemini CLI, Codex, Cursor… giúp **kiểm tra, hoàn thiện website thương mại điện tử và xuất trọn bộ hồ sơ pháp lý** theo **Luật Thương mại điện tử 2025**, **Nghị định 248/2026/NĐ-CP** và thể thức văn bản **Nghị định 30/2020/NĐ-CP**.
 
