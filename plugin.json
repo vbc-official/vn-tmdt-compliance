@@ -1,0 +1,18 @@
+{
+  "name": "vn-tmdt-compliance",
+  "displayName": "Chuẩn hóa Pháp lý TMĐT Việt Nam (Luật TMĐT 2025 & NĐ 248/2026)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Cộng đồng Doanh nghiệp Việt Nam",
+    "url": "https://github.com/cddoanhnghiepvietnam-commits"
+  },
+  "repository": "https://github.com/cddoanhnghiepvietnam-commits/vn-tmdt-compliance",
+  "homepage": "https://github.com/cddoanhnghiepvietnam-commits/vn-tmdt-compliance",
+  "description": "Bộ công cụ và AI Skill chuẩn hóa pháp lý website thương mại điện tử Việt Nam theo Luật TMĐT 2025, Nghị định 248/2026/NĐ-CP và thể thức Nghị định 30/2020/NĐ-CP: đủ 9 văn bản quy định, chân trang pháp nhân, checkbox rà soát đơn hàng, Tờ khai Mẫu 01/02, Đề án Mẫu 05 và xuất bộ PDF chuẩn.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Kiểm tra xem website này đã đạt chuẩn Thông báo TMĐT (Tích xanh) chưa",
+    "Tạo đủ 9 trang chính sách, chân trang Điều 4 và ô tích rà soát đơn hàng Điều 12",
+    "Xuất bộ PDF Tờ khai Mẫu 01, Quyết định và 09 Quy định chuẩn Nghị định 30/2020"
+  ]
+}
