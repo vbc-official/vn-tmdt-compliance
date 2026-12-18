@@ -50,3 +50,6 @@ Bộ công cụ này hỗ trợ chuẩn hóa kỹ thuật và soạn thảo văn
 
 ## Giấy phép
 Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Cộng đồng Doanh nghiệp Việt Nam.
+
+## Hệ sinh thái AI Skill VBC
+- Khám phá và cài đặt nhanh toàn bộ **1.166+ AI Skill** của VBC tại: [vbc-skill-cli](https://github.com/vbc-official/vbc-skill-cli)
