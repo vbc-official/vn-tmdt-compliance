@@ -3,7 +3,6 @@
 Bộ công cụ và AI Skill (`SKILL.md`) dành cho Antigravity, Claude Code, Gemini CLI, Codex, Cursor… giúp **kiểm tra, hoàn thiện website thương mại điện tử và xuất trọn bộ hồ sơ pháp lý** theo **Luật Thương mại điện tử 2025**, **Nghị định 248/2026/NĐ-CP** và thể thức văn bản **Nghị định 30/2020/NĐ-CP**.
 
 ## Tính năng chính
-
 - **Phân loại thủ tục chính xác:** Miễn trừ / **Thông báo nền tảng kinh doanh trực tiếp (Tích xanh - Mẫu số 01, Sở Công Thương)** / **Đăng ký nền tảng trung gian (Tích đỏ - Mẫu số 02 & Đề án Mẫu số 05, Cục TMĐT&KTS)**.
 - **Trọn bộ 09 văn bản quy định + Tờ khai Mẫu 01 + Quyết định ban hành:**
   1. Chính sách bảo mật dữ liệu cá nhân *(gồm quy trình 04 bước hạn chế xử lý, xóa, hủy dữ liệu - Điều 5 NĐ 248)*
@@ -28,47 +27,14 @@ git clone https://github.com/vbc-official/vn-tmdt-compliance.git
 ```
 
 ### Antigravity (dạng Plugin)
-
 Chép thư mục `vn-tmdt-compliance/` vào:
-
 - Windows: `%USERPROFILE%\.gemini\config\plugins\vn-tmdt-compliance\`
 - macOS / Linux: `~/.gemini/config/plugins/vn-tmdt-compliance/`
 
 ### Antigravity / Gemini CLI / Claude Code / Cursor (dạng Skill độc lập)
-
 Chép thư mục `skills/vn-tmdt-compliance/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.claude/skills/` trong dự án).
 
-## Sử dụng
-
-Yêu cầu agent áp dụng skill `vn-tmdt-compliance` cho website của bạn. Agent sẽ đi theo quy trình 06 giai đoạn trong [SKILL.md](skills/vn-tmdt-compliance/SKILL.md): phân loại thủ tục, thu thập hồ sơ pháp nhân, công bố 09 văn bản, chuẩn hóa chân trang và checkbox đặt hàng, xuất PDF, ký số và nộp hồ sơ.
-
-## Cấu trúc thư mục
-
-```text
-vn-tmdt-compliance/
-├── README.md
-├── LICENSE
-├── plugin.json
-├── assets/
-│   └── icon.svg
-└── skills/
-    └── vn-tmdt-compliance/
-        ├── SKILL.md
-        ├── skill.yaml
-        ├── README.md
-        ├── references/
-        │   ├── phan-loai-thu-tuc-nd248.md
-        │   ├── the-thuc-van-ban-nd30.md
-        │   ├── checklist-tham-dinh-so-cong-thuong.md
-        │   └── ho-so-san-trung-gian-mau02-05.md
-        ├── templates/
-        └── tools/
-```
-
-Thư mục `references/` trước đây có tên `guides/`. Nội dung giữ nguyên, chỉ đổi tên cho khớp cấu trúc skill chuẩn.
-
 ## Công cụ dòng lệnh đi kèm
-
 Yêu cầu **Node.js 18+**, `playwright` (khuyến nghị cài thêm `pdf-lib`):
 
 ```bash
@@ -80,13 +46,14 @@ node skills/vn-tmdt-compliance/tools/audit-live-site.cjs --base https://tenmien.
 ```
 
 ## Lưu ý pháp lý
-
-Bộ công cụ này hỗ trợ chuẩn hóa kỹ thuật và soạn thảo văn bản mẫu, không thay thế tư vấn pháp lý chuyên sâu. Doanh nghiệp tự chịu trách nhiệm rà soát nội dung trước khi ký số, đóng dấu và nộp lên `online.gov.vn`. Kiểm chứng điều khoản, mẫu biểu và thời hạn từ văn bản hiện hành trên nguồn chính thức trước khi kết luận. Không đưa thông tin ĐKKD, CCCD thật hoặc thư mục `ho-so-tmdt/` lên kho mã công khai.
+Bộ công cụ này hỗ trợ chuẩn hóa kỹ thuật và soạn thảo văn bản mẫu, không thay thế tư vấn pháp lý chuyên sâu. Doanh nghiệp tự chịu trách nhiệm rà soát nội dung trước khi ký số, đóng dấu và nộp lên `online.gov.vn`. Không đưa thông tin ĐKKD, CCCD thật hoặc thư mục `ho-so-tmdt/` lên kho mã công khai.
 
 ## Giấy phép
-
 Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Cộng đồng Doanh nghiệp Việt Nam.
+
+## Hệ sinh thái AI Skill VBC
+- Khám phá và cài đặt nhanh toàn bộ **1.166+ AI Skill** của VBC tại: [vbc-skill-cli](https://github.com/vbc-official/vbc-skill-cli)
 
 ---
 
-Phát triển bởi [Cộng đồng Doanh nghiệp Việt Nam (VBC)](https://congdongdoanhnghiep.vn) — nền tảng kết nối và hỗ trợ doanh nghiệp Việt Nam phát triển trực tuyến.
+**Cộng đồng Doanh nghiệp Việt Nam** — https://congdongdoanhnghiep.vn
