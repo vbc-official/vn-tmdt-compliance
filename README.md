@@ -53,3 +53,7 @@ Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 
 
 ## Hệ sinh thái AI Skill VBC
 - Khám phá và cài đặt nhanh toàn bộ **1.166+ AI Skill** của VBC tại: [vbc-skill-cli](https://github.com/vbc-official/vbc-skill-cli)
+
+---
+
+**Cộng đồng Doanh nghiệp Việt Nam** — https://congdongdoanhnghiep.vn
