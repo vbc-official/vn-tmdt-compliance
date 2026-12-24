@@ -1,0 +1,5 @@
+name: vn_tmdt_compliance
+title: VN TMĐT Compliance
+description: Chuẩn hóa pháp lý và kỹ thuật cho website thương mại điện tử Việt Nam theo Luật Thương mại điện tử 2025, Nghị định 248/2026/NĐ-CP và Nghị định 30/2020/NĐ-CP để nộp hồ sơ Thông báo (Mẫu số 01, Tích xanh) hoặc Đăng ký (Mẫu số 02 & Đề án Mẫu số 05, Tích đỏ) trên online.gov.vn, gồm phân loại miễn trừ/thông báo/đăng ký, 09 trang chính sách, chân trang Điều 4, checkbox rà soát đơn hàng Điều 12 và xuất PDF hồ sơ.
+category: Work and knowledge
+include_in_prompt: true
